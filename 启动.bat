@@ -3,7 +3,8 @@ chcp 65001 >nul
 title Circuit TF Lab
 cd /d "%~dp0"
 
-rem 开发模式启动（需本机 Python 环境）；分发包请直接双击 CircuitTFLab.exe
+rem Dev mode: requires local Python. For the released package, run CircuitTFLab.exe
+rem (Chinese comments break cmd parsing under chcp 65001, so keep this file ASCII only)
 set "PY=D:\Anaconda3\envs\py311\python.exe"
 if not exist "%PY%" set "PY=python"
 
